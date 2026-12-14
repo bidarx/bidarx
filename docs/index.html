@@ -3,405 +3,315 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bidar — Independent Developer &amp; Open-Source Maintainer</title>
-<meta name="description" content="Portfolio of Bidar (bidarx): lightweight, zero-dependency open-source tools for developers, AI workflows, game development, and digital creators.">
-<meta property="og:title" content="Bidar — Independent Developer &amp; Open-Source Maintainer">
-<meta property="og:description" content="Building lightweight tools for developers, AI workflows, game development, and digital creators.">
+<title>BIDAR — Independent Developer &amp; Open-Source Maintainer</title>
+<meta name="description" content="Independent developer building practical open-source tools for AI workflows, game development, and digital creators.">
+<meta property="og:title" content="BIDAR — Independent Developer &amp; Open-Source Maintainer">
+<meta property="og:description" content="Building practical software for developers and digital creators.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bidarx.github.io/bidarx/">
 <meta property="og:image" content="https://bidarx.github.io/bidarx/social-preview.png">
 <meta name="twitter:card" content="summary_large_image">
 <style>
   :root {
-    --bg: #090c10;
-    --surface: #11161f;
-    --surface-2: #161b22;
-    --border: #262c36;
-    --text: #f0f6fc;
-    --muted: #8b949e;
-    --accent: #58a6ff;
-    --accent-soft: rgba(88, 166, 255, 0.12);
-    --green: #3fb950;
+    --bg: #101010;
+    --fg: #F2F0EB;
+    --muted: #8A8882;
+    --rule: #262626;
+    --surface: #161616;
+    --accent: #E5FF54;
+    --accent-fg: #101010;
   }
   [data-theme="light"] {
-    --bg: #ffffff;
-    --surface: #f6f8fa;
-    --surface-2: #ffffff;
-    --border: #d0d7de;
-    --text: #1f2328;
-    --muted: #57606a;
-    --accent: #0969da;
-    --accent-soft: rgba(9, 105, 218, 0.08);
-    --green: #1a7f37;
+    --bg: #F2F0EB;
+    --fg: #101010;
+    --muted: #5C5B57;
+    --rule: #D6D3CB;
+    --surface: #EAE7E0;
+    --accent: #101010;
+    --accent-fg: #F2F0EB;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   body {
     margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
     background: var(--bg);
-    color: var(--text);
-    line-height: 1.6;
+    color: var(--fg);
+    font-family: "Helvetica Neue", Helvetica, Arial, -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.55;
     -webkit-font-smoothing: antialiased;
   }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .nav {
-    position: sticky; top: 0; z-index: 20;
-    backdrop-filter: blur(10px);
-    background: color-mix(in srgb, var(--bg) 84%, transparent);
-    border-bottom: 1px solid var(--border);
+  a { color: var(--fg); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--rule); }
+  a:hover { text-decoration-color: var(--fg); }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px 88px; }
+  header.topbar {
+    border-bottom: 1px solid var(--rule);
+    padding: 18px 0;
+    display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap;
   }
-  .nav-inner {
-    max-width: 1080px; margin: 0 auto; padding: 14px 20px;
-    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
-  }
-  .brand { font-weight: 700; color: var(--text); letter-spacing: -0.02em; font-size: 1.05rem; }
-  .nav-links { display: flex; gap: 18px; align-items: center; flex-wrap: wrap; font-size: 0.9rem; }
-  .nav-links a { color: var(--muted); font-weight: 500; }
-  .nav-links a:hover { color: var(--text); text-decoration: none; }
+  nav { display: flex; gap: 22px; align-items: center; flex-wrap: wrap; font-size: 0.88rem; }
+  nav a { text-decoration: none; color: var(--muted); }
+  nav a:hover { color: var(--fg); }
   .theme-btn {
-    background: var(--surface); color: var(--text); border: 1px solid var(--border);
-    border-radius: 8px; padding: 6px 10px; font-size: 0.82rem; cursor: pointer; font-weight: 500;
+    background: transparent; color: var(--fg); border: 1px solid var(--rule);
+    padding: 5px 11px; font-family: inherit; font-size: 0.8rem; cursor: pointer; border-radius: 2px;
   }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px 72px; }
-  .hero { padding: 64px 0 44px; border-bottom: 1px solid var(--border); }
-  .eyebrow {
-    display: inline-block; font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
-    font-size: 0.78rem; color: var(--accent); background: var(--accent-soft);
-    padding: 4px 10px; border-radius: 999px; margin-bottom: 16px;
+  .theme-btn:hover { border-color: var(--fg); }
+
+  /* Asymmetric Swiss Hero */
+  .hero {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 40px;
+    padding: 64px 0 52px;
+    border-bottom: 1px solid var(--rule);
+    align-items: end;
   }
-  .hero h1 { font-size: clamp(2.1rem, 4.5vw, 3.2rem); letter-spacing: -0.03em; margin: 0 0 10px; line-height: 1.15; }
-  .hero .title { font-size: 1.25rem; font-weight: 500; margin: 0 0 12px; color: var(--text); }
-  .hero .sub { color: var(--muted); max-width: 680px; font-size: 1.02rem; margin: 0 0 24px; }
-  .cta-row { display: flex; gap: 10px; flex-wrap: wrap; }
-  .btn {
-    display: inline-flex; align-items: center; gap: 6px; padding: 9px 16px;
-    border-radius: 8px; font-weight: 600; font-size: 0.9rem;
-    border: 1px solid var(--border); background: var(--surface); color: var(--text);
+  @media (max-width: 820px) { .hero { grid-template-columns: 1fr; gap: 28px; padding: 44px 0 36px; } }
+  .wordmark {
+    font-size: clamp(4.2rem, 11vw, 8.2rem);
+    font-weight: 800;
+    letter-spacing: -0.05em;
+    line-height: 0.92;
+    margin: 0;
   }
-  .btn:hover { text-decoration: none; border-color: var(--accent); }
-  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
-  section { padding: 48px 0 0; }
-  h2 { font-size: 1.45rem; letter-spacing: -0.02em; margin: 0 0 8px; }
-  .sec-sub { color: var(--muted); margin: 0 0 22px; font-size: 0.95rem; }
-  .toolbar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 20px; }
+  .wordmark .dot { color: #E5FF54; }
+  [data-theme="light"] .wordmark .dot { background: #E5FF54; color: #101010; padding: 0 4px; }
+  .hero-right { border-left: 1px solid var(--rule); padding-left: 28px; }
+  @media (max-width: 820px) { .hero-right { border-left: 0; border-top: 1px solid var(--rule); padding-left: 0; padding-top: 20px; } }
+  .roles { font-size: 1.12rem; font-weight: 600; margin: 0 0 18px; line-height: 1.45; }
+  .lead { color: var(--muted); margin: 0; font-size: 0.98rem; max-width: 44ch; }
+
+  section { padding: 56px 0 0; }
+  .sec-head {
+    display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 12px;
+    border-bottom: 1px solid var(--rule); padding-bottom: 12px; margin-bottom: 28px;
+  }
+  .sec-head h2 { margin: 0; font-size: 0.85rem; font-family: ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+
+  /* Featured 01 & 02 Editorial Blocks */
+  .featured {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 32px;
+    padding-bottom: 40px; border-bottom: 1px solid var(--rule);
+  }
+  @media (max-width: 860px) { .featured { grid-template-columns: 1fr; } }
+  .feat-item { display: flex; flex-direction: column; gap: 14px; }
+  .feat-top { display: flex; align-items: center; gap: 12px; }
+  .feat-top img { width: 32px; height: 32px; display: block; }
+  .feat-title { font-size: 1.45rem; font-weight: 700; letter-spacing: -0.02em; margin: 0; }
+  .feat-desc { margin: 0; color: var(--muted); font-size: 0.96rem; }
+  pre {
+    margin: 4px 0 0; padding: 14px 16px; background: var(--surface); border: 1px solid var(--rule);
+    border-radius: 2px; overflow-x: auto; font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 0.8rem; line-height: 1.5; color: var(--fg);
+  }
+  .links-row { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.88rem; }
+
+  /* Filterable Editorial Index */
+  .controls { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 28px 0 18px; }
   .search {
-    flex: 1 1 240px; padding: 9px 12px; border-radius: 8px;
-    border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 0.92rem;
+    flex: 1 1 220px; background: transparent; color: var(--fg); border: 1px solid var(--rule);
+    padding: 8px 12px; font-family: inherit; font-size: 0.9rem; border-radius: 2px;
   }
   .filters { display: flex; gap: 6px; flex-wrap: wrap; }
-  .pill {
-    padding: 7px 12px; border-radius: 999px; border: 1px solid var(--border);
-    background: var(--surface); color: var(--muted); font-size: 0.84rem; cursor: pointer; font-weight: 500;
+  .fbtn {
+    background: transparent; color: var(--muted); border: 1px solid var(--rule);
+    padding: 7px 12px; font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; border-radius: 2px;
   }
-  .pill.active { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(310px, 1fr)); gap: 16px; }
-  .card {
-    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
-    padding: 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
-    transition: border-color .15s ease;
+  .fbtn.active { background: var(--accent); color: var(--accent-fg); border-color: var(--accent); font-weight: 700; }
+
+  .index-list { border-top: 1px solid var(--rule); }
+  .row {
+    display: grid; grid-template-columns: 44px 36px 190px 1fr auto; gap: 16px; align-items: center;
+    padding: 18px 0; border-bottom: 1px solid var(--rule);
   }
-  .card:hover { border-color: var(--accent); }
-  .card-head { display: flex; align-items: center; gap: 12px; }
-  .card-head img { width: 38px; height: 38px; border-radius: 8px; flex-shrink: 0; }
-  .card-title { font-weight: 700; font-size: 1.05rem; margin: 0; }
-  .card-meta { font-size: 0.78rem; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Consolas, monospace; }
-  .card-desc { margin: 0; font-size: 0.92rem; color: var(--muted); }
-  .card-links { display: flex; gap: 12px; flex-wrap: wrap; font-size: 0.86rem; font-weight: 500; padding-top: 8px; border-top: 1px solid var(--border); }
-  .expertise-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
-  .exp-box { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 18px; }
-  .exp-box h3 { margin: 0 0 8px; font-size: 0.98rem; }
-  .exp-box ul { margin: 0; padding-left: 18px; color: var(--muted); font-size: 0.9rem; }
-  table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; font-size: 0.9rem; }
-  th, td { text-align: left; padding: 11px 14px; border-bottom: 1px solid var(--border); }
-  th { color: var(--muted); font-weight: 600; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.03em; }
-  tr:last-child td { border-bottom: 0; }
-  .empty { color: var(--muted); text-align: center; padding: 32px; border: 1px dashed var(--border); border-radius: 10px; }
-  footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; color: var(--muted); font-size: 0.85rem; }
+  @media (max-width: 820px) {
+    .row { grid-template-columns: 36px 32px 1fr; align-items: start; }
+    .row-desc, .row-links { grid-column: 1 / -1; }
+  }
+  .row-num { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.82rem; color: var(--muted); }
+  .row img { width: 28px; height: 28px; display: block; }
+  .row-name { font-weight: 700; font-size: 1.02rem; }
+  .row-meta { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.75rem; color: var(--muted); }
+  .row-desc { color: var(--muted); font-size: 0.92rem; }
+  .row-links { display: flex; gap: 14px; font-size: 0.85rem; white-space: nowrap; }
+
+  /* Typographic Expertise */
+  .exp-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  @media (max-width: 760px) { .exp-grid { grid-template-columns: 1fr; gap: 22px; } }
+  .exp-col h3 { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.8rem; letter-spacing: 0.12em; margin: 0 0 8px; }
+  .exp-col p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+
+  footer {
+    margin-top: 72px; padding-top: 22px; border-top: 1px solid var(--rule);
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 14px;
+    font-size: 0.85rem; color: var(--muted);
+  }
 </style>
 </head>
 <body>
-<nav class="nav" aria-label="Primary navigation">
-  <div class="nav-inner">
-    <a class="brand" href="#top">Bidar / bidarx</a>
-    <div class="nav-links">
-      <a href="#projects">Projects</a>
-      <a href="#demos">Interactive Demos</a>
-      <a href="#downloads">Downloads</a>
-      <a href="#about">Expertise</a>
-      <a href="#contribute">Contribute</a>
+<div class="wrap">
+  <header class="topbar">
+    <span class="mono">BIDARX / INDEX 2026</span>
+    <nav aria-label="Primary navigation">
+      <a href="#work">Selected Work</a>
+      <a href="#expertise">Expertise</a>
       <a href="#contact">Contact</a>
-      <button id="themeToggle" class="theme-btn" type="button" aria-label="Toggle light and dark theme">Theme</button>
-    </div>
-  </div>
-</nav>
-
-<main id="top" class="wrap">
-  <header class="hero">
-    <span class="eyebrow">Open-Source Developer Portfolio</span>
-    <h1>Bidar</h1>
-    <p class="title">Independent Developer &amp; Open-Source Maintainer</p>
-    <p class="sub">Building lightweight tools for developers, AI workflows, game development, and digital creators. Focused on zero-dependency CLIs, local-first privacy, and clean engineering.</p>
-    <div class="cta-row">
-      <a class="btn primary" href="#projects">Explore Projects</a>
-      <a class="btn" href="https://github.com/bidarx">GitHub Profile</a>
-      <a class="btn" href="#demos">Try Browser Demos</a>
-    </div>
+      <a href="https://github.com/bidarx">GitHub</a>
+      <button id="themeBtn" class="theme-btn" type="button">Light / Dark</button>
+    </nav>
   </header>
 
-  <section id="projects" aria-label="Open-source projects">
-    <h2>Open-Source Projects</h2>
-    <p class="sec-sub">Filter by category or search by keyword, format, or language.</p>
-    <div class="toolbar">
-      <input id="searchInput" class="search" type="search" placeholder="Search projects (e.g. MCP, TOML, .env, GLB, subtitles, C#)..." aria-label="Search projects">
-      <div class="filters" role="group" aria-label="Project category filters">
-        <button class="pill active" data-cat="all" type="button">All</button>
-        <button class="pill" data-cat="ai" type="button">AI Tooling</button>
-        <button class="pill" data-cat="security" type="button">Security</button>
-        <button class="pill" data-cat="gamedev" type="button">3D &amp; Game Dev</button>
-        <button class="pill" data-cat="media" type="button">Media &amp; Video</button>
+  <main>
+    <section class="hero" style="padding-top:56px">
+      <div>
+        <h1 class="wordmark">BIDAR<span class="dot">.</span></h1>
       </div>
-    </div>
-    <div id="projectGrid" class="grid"></div>
-  </section>
+      <div class="hero-right">
+        <p class="roles">Independent Developer<br>Open-Source Maintainer<br>Visual Effects Artist</p>
+        <p class="lead">Building practical software for developers and digital creators. Small, local-first tools with zero telemetry and minimal dependencies.</p>
+      </div>
+    </section>
 
-  <section id="demos" aria-label="Interactive browser demos">
-    <h2>Interactive Browser Demos</h2>
-    <p class="sec-sub">Run directly in your browser with zero file uploads—100% client-side.</p>
-    <div class="grid">
-      <article class="card">
-        <div>
-          <div class="card-head">
-            <img src="logos/polygauge.svg" alt="polygauge logo">
-            <div><h3 class="card-title">polygauge — 3D Asset Auditor</h3><div class="card-meta">.glb &middot; .gltf &middot; .obj</div></div>
+    <section id="work">
+      <div class="sec-head">
+        <h2>Selected Work / Open Source</h2>
+        <span class="mono">01 — 06 · MIT Licensed</span>
+      </div>
+
+      <div class="featured">
+        <article class="feat-item">
+          <div class="feat-top">
+            <img src="logos/mcpvigil.svg" alt="mcpvigil symbol">
+            <div>
+              <div class="mono">01 / v0.2.0 · Python 3.10+</div>
+              <h3 class="feat-title"><a href="https://github.com/bidarx/mcpvigil">mcpvigil</a></h3>
+            </div>
           </div>
-          <p class="card-desc" style="margin-top:10px">Drop any 3D mesh or load sample models to inspect triangle counts, UVs, normals, embedded texture dimensions, and mobile/web/desktop game budgets.</p>
-        </div>
-        <div class="card-links">
-          <a href="https://bidarx.github.io/polygauge/">Launch Interactive Demo &rarr;</a>
-          <a href="https://github.com/bidarx/polygauge">Source</a>
-        </div>
-      </article>
-      <article class="card">
-        <div>
-          <div class="card-head">
-            <img src="logos/cuevet.svg" alt="cuevet logo">
-            <div><h3 class="card-title">cuevet — Subtitle Linter &amp; Converter</h3><div class="card-meta">.srt &middot; .vtt &middot; Unicode/UTF-8</div></div>
+          <p class="feat-desc">Static MCP configuration auditor for JSON and OpenAI Codex TOML files with secret detection, dry-run fixes, automatic backups, HTML/SARIF 2.1.0 reports, and cross-client diffing.</p>
+          <pre><code>$ mcpvigil check mcp.json
+ERROR   MCP008  env.OPENAI_API_KEY   Hardcoded key (sk-p...3456)
+WARNING MCP009  autoApprove          Wildcard approval enabled
+Summary: 1 error(s), 1 warning(s), 0 info</code></pre>
+          <div class="links-row">
+            <a href="https://github.com/bidarx/mcpvigil">Repository</a>
+            <a href="https://bidarx.github.io/mcpvigil/">Documentation</a>
+            <a href="https://github.com/bidarx/mcpvigil/releases/tag/v0.2.0">Release v0.2.0</a>
           </div>
-          <p class="card-desc" style="margin-top:10px">Lint subtitle readability (CPS, line length, overlaps), shift timecodes, repair overlaps, and export clean UTF-8 WebVTT or SubRip directly in your browser.</p>
+        </article>
+
+        <article class="feat-item">
+          <div class="feat-top">
+            <img src="logos/ctxslice.svg" alt="ctxslice symbol">
+            <div>
+              <div class="mono">02 / v0.2.0 · Python 3.10+</div>
+              <h3 class="feat-title"><a href="https://github.com/bidarx/ctxslice">ctxslice</a></h3>
+            </div>
+          </div>
+          <p class="feat-desc">.gitignore-aware codebase context packer with presets, git-tracked filtering, estimated token budgeting, automatic secret redaction, Markdown/XML export, and optional Tkinter GUI.</p>
+          <pre><code>$ ctxslice ./src --preset review --stats
+ctxslice v0.2.0 — 4 file(s), ~1,240 estimated tokens
+  ~512 tok   148 lines  ctxslice/packer.py
+  ~310 tok    98 lines  ctxslice/cli.py</code></pre>
+          <div class="links-row">
+            <a href="https://github.com/bidarx/ctxslice">Repository</a>
+            <a href="https://bidarx.github.io/ctxslice/">Documentation</a>
+            <a href="https://github.com/bidarx/ctxslice/releases/tag/v0.2.0">Release v0.2.0</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="controls">
+        <input id="q" class="search" type="search" placeholder="Filter index by name, format, or keyword..." aria-label="Filter projects">
+        <div class="filters" role="group" aria-label="Category filter">
+          <button class="fbtn active" data-cat="all" type="button">All</button>
+          <button class="fbtn" data-cat="ai" type="button">Software &amp; AI</button>
+          <button class="fbtn" data-cat="3d" type="button">Real-Time &amp; 3D</button>
+          <button class="fbtn" data-cat="media" type="button">Media</button>
         </div>
-        <div class="card-links">
-          <a href="https://bidarx.github.io/cuevet/">Launch Interactive Demo &rarr;</a>
-          <a href="https://github.com/bidarx/cuevet">Source</a>
+      </div>
+      <div id="indexList" class="index-list"></div>
+    </section>
+
+    <section id="expertise">
+      <div class="sec-head">
+        <h2>Expertise</h2>
+        <span class="mono">Background &amp; Practice</span>
+      </div>
+      <div class="exp-grid">
+        <div class="exp-col">
+          <h3>SOFTWARE &amp; AI</h3>
+          <p>Python, C#, AI tooling, developer utilities</p>
         </div>
-      </article>
-    </div>
-  </section>
-
-  <section id="downloads" aria-label="Verified releases and documentation">
-    <h2>Releases &amp; Documentation</h2>
-    <p class="sec-sub">Verified release packages include Python wheels (<code>.whl</code>), source tarballs, portable ZIPs, and <code>SHA256SUMS.txt</code>.</p>
-    <div style="overflow-x:auto">
-      <table>
-        <thead><tr><th>Project</th><th>Latest Release</th><th>Documentation</th><th>Release Package</th></tr></thead>
-        <tbody>
-          <tr><td><strong>mcpvigil</strong></td><td><code>v0.2.0</code></td><td><a href="https://bidarx.github.io/mcpvigil/">Product Docs</a></td><td><a href="https://github.com/bidarx/mcpvigil/releases/tag/v0.2.0">Download v0.2.0</a></td></tr>
-          <tr><td><strong>ctxslice</strong></td><td><code>v0.2.0</code></td><td><a href="https://bidarx.github.io/ctxslice/">Product Docs</a></td><td><a href="https://github.com/bidarx/ctxslice/releases/tag/v0.2.0">Download v0.2.0</a></td></tr>
-          <tr><td><strong>envsieve</strong></td><td><code>v0.2.0</code></td><td><a href="https://bidarx.github.io/envsieve/">Product Docs</a></td><td><a href="https://github.com/bidarx/envsieve/releases/tag/v0.2.0">Download v0.2.0</a></td></tr>
-          <tr><td><strong>polygauge</strong></td><td><code>v0.2.0</code></td><td><a href="https://bidarx.github.io/polygauge/">Docs &amp; Demo</a></td><td><a href="https://github.com/bidarx/polygauge/releases/tag/v0.2.0">Download v0.2.0</a></td></tr>
-          <tr><td><strong>cuevet</strong></td><td><code>v0.2.0</code></td><td><a href="https://bidarx.github.io/cuevet/">Docs &amp; Demo</a></td><td><a href="https://github.com/bidarx/cuevet/releases/tag/v0.2.0">Download v0.2.0</a></td></tr>
-          <tr><td><strong>Windows Right-Click Video Trimmer</strong></td><td><code>main (C#)</code></td><td><a href="https://github.com/bidarx/windows-rightclick-video-trimmer#readme">README</a></td><td><a href="https://github.com/bidarx/windows-rightclick-video-trimmer">Repository</a></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section id="about" aria-label="Developer expertise">
-    <h2>About &amp; Technical Expertise</h2>
-    <p class="sec-sub">Practical experience across developer tooling, visual effects, and real-time 3D pipelines.</p>
-    <div class="expertise-grid">
-      <div class="exp-box">
-        <h3>Software &amp; AI Tooling</h3>
-        <ul>
-          <li>Open-source software development</li>
-          <li>AI-assisted development &amp; MCP workflows</li>
-          <li>Developer tooling &amp; CLI engineering</li>
-          <li>Python &amp; C#</li>
-        </ul>
+        <div class="exp-col">
+          <h3>REAL-TIME &amp; 3D</h3>
+          <p>Blender, game development, asset pipelines</p>
+        </div>
+        <div class="exp-col">
+          <h3>VISUAL EFFECTS &amp; MEDIA</h3>
+          <p>After Effects, visual effects, media processing</p>
+        </div>
       </div>
-      <div class="exp-box">
-        <h3>3D &amp; Game Development</h3>
-        <ul>
-          <li>Game development workflows</li>
-          <li>Blender &amp; real-time 3D pipelines</li>
-          <li>Asset validation &amp; performance budgets</li>
-        </ul>
-      </div>
-      <div class="exp-box">
-        <h3>Visual Effects &amp; Media</h3>
-        <ul>
-          <li>Visual effects production</li>
-          <li>After Effects</li>
-          <li>Media &amp; subtitle processing utilities</li>
-        </ul>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="contribute" aria-label="Contributing">
-    <h2>Contribute</h2>
-    <p class="sec-sub">All CLI tools are MIT-licensed, standard-library-first, and welcome focused pull requests, bug reports, and edge-case fixtures.</p>
-    <div class="exp-box">
-      <p style="margin:0;color:var(--muted)">Each repository includes <code>CONTRIBUTING.md</code>, <code>SECURITY.md</code>, automated <code>unittest</code> suites, and cross-platform GitHub Actions CI. Open an issue on any repository to suggest a new client schema, file format rule, or workflow improvement.</p>
-    </div>
-  </section>
-
-  <section id="contact" aria-label="Contact">
-    <h2>Contact</h2>
-    <p class="sec-sub">For open-source collaboration, bug reports, or creative technical projects:</p>
-    <div class="cta-row">
-      <a class="btn" href="mailto:bidarvfx@gmail.com">bidarvfx@gmail.com</a>
-      <a class="btn" href="https://github.com/bidarx">GitHub</a>
-      <a class="btn" href="https://www.bidarvfx.com/">bidarvfx.com</a>
-      <a class="btn" href="https://youtube.com/@bidarvfx">YouTube</a>
-    </div>
-  </section>
+    <section id="contact">
+      <div class="sec-head">
+        <h2>Contact &amp; Links</h2>
+        <span class="mono">Netherlands</span>
+      </div>
+      <div class="links-row">
+        <a href="mailto:bidarvfx@gmail.com">bidarvfx@gmail.com</a>
+        <a href="https://github.com/bidarx">github.com/bidarx</a>
+        <a href="https://www.bidarvfx.com/">bidarvfx.com</a>
+        <a href="https://youtube.com/@bidarvfx">YouTube</a>
+        <a href="https://instagram.com/bidarvfx">Instagram</a>
+        <a href="https://tiktok.com/@bidarvfx">TikTok</a>
+      </div>
+    </section>
+  </main>
 
   <footer>
-    <span>&copy; 2026 Bidar (bidarx) &middot; Open-source projects released under the MIT License.</span>
-    <span>No telemetry &middot; Zero external frontend dependencies</span>
+    <span>&copy; 2026 Bidar (bidarx)</span>
+    <span>Static HTML · Zero external dependencies</span>
   </footer>
-</main>
+</div>
 
 <script>
-const PROJECTS = [
-  {
-    name: "mcpvigil",
-    cat: "ai",
-    logo: "logos/mcpvigil.svg",
-    meta: "v0.2.0 · Python · Zero Deps",
-    desc: "MCP configuration auditor (JSON & Codex TOML), secret scanner, safe dry-run fixer with backups, HTML/SARIF 2.1.0 reports, and cross-client diff CLI.",
-    repo: "https://github.com/bidarx/mcpvigil",
-    docs: "https://bidarx.github.io/mcpvigil/",
-    release: "https://github.com/bidarx/mcpvigil/releases/tag/v0.2.0",
-    tags: "mcp codex toml antigravity claude cursor vscode security sarif"
-  },
-  {
-    name: "ctxslice",
-    cat: "ai",
-    logo: "logos/ctxslice.svg",
-    meta: "v0.2.0 · Python · Zero Deps",
-    desc: ".gitignore-aware AI context packer with presets, git-tracked mode, estimated token budgeting, automatic secret redaction, and optional dark-mode GUI.",
-    repo: "https://github.com/bidarx/ctxslice",
-    docs: "https://bidarx.github.io/ctxslice/",
-    release: "https://github.com/bidarx/ctxslice/releases/tag/v0.2.0",
-    tags: "llm context packer tokens prompt markdown xml tkinter gui"
-  },
-  {
-    name: "envsieve",
-    cat: "security",
-    logo: "logos/envsieve.svg",
-    meta: "v0.2.0 · Python · Zero Deps",
-    desc: ".env syntax linter, secret-free .env.example drift syncer, git pre-commit hook installer, and local secret leak scanner with SARIF 2.1.0 output.",
-    repo: "https://github.com/bidarx/envsieve",
-    docs: "https://bidarx.github.io/envsieve/",
-    release: "https://github.com/bidarx/envsieve/releases/tag/v0.2.0",
-    tags: "dotenv env linter secrets security pre-commit hook sarif"
-  },
-  {
-    name: "polygauge",
-    cat: "gamedev",
-    logo: "logos/polygauge.svg",
-    meta: "v0.2.0 · Python · Zero Deps",
-    desc: "Pure-Python .glb, .gltf, and .obj inspector and game-ready budget auditor with mobile, web, and desktop presets, HTML reports, GUI, and browser demo.",
-    repo: "https://github.com/bidarx/polygauge",
-    docs: "https://bidarx.github.io/polygauge/",
-    demo: "https://bidarx.github.io/polygauge/",
-    release: "https://github.com/bidarx/polygauge/releases/tag/v0.2.0",
-    tags: "3d glb gltf obj gamedev blender unity uefn textures html demo"
-  },
-  {
-    name: "cuevet",
-    cat: "media",
-    logo: "logos/cuevet.svg",
-    meta: "v0.2.0 · Python · Zero Deps",
-    desc: ".srt/.vtt subtitle linter, encoding-aware batch converter with universal Unicode and UTF-8 support, FPS timecode shifter, overlap fixer, GUI, and browser demo.",
-    repo: "https://github.com/bidarx/cuevet",
-    docs: "https://bidarx.github.io/cuevet/",
-    demo: "https://bidarx.github.io/cuevet/",
-    release: "https://github.com/bidarx/cuevet/releases/tag/v0.2.0",
-    tags: "subtitles srt vtt unicode utf-8 video editing timecode fps demo"
-  },
-  {
-    name: "Windows Right-Click Video Trimmer",
-    cat: "media",
-    logo: "logos/video-trimmer.svg",
-    meta: "Active · C# · Windows",
-    desc: "Lightweight Windows Explorer context-menu utility for fast local video trimming without opening a heavy non-linear editor.",
-    repo: "https://github.com/bidarx/windows-rightclick-video-trimmer",
-    docs: "https://github.com/bidarx/windows-rightclick-video-trimmer#readme",
-    tags: "windows c# video trimmer media utility context menu"
-  }
+const ITEMS = [
+  { num:"01", cat:"ai", logo:"logos/mcpvigil.svg", name:"mcpvigil", meta:"Python · v0.2.0", desc:"Static MCP configuration auditor for JSON and Codex TOML with secret scanning, safe dry-run fixes, and HTML/SARIF reports.", repo:"https://github.com/bidarx/mcpvigil", docs:"https://bidarx.github.io/mcpvigil/", rel:"https://github.com/bidarx/mcpvigil/releases/tag/v0.2.0" },
+  { num:"02", cat:"ai", logo:"logos/ctxslice.svg", name:"ctxslice", meta:"Python · v0.2.0", desc:".gitignore-aware codebase context packer with presets, estimated token budgeting, secret redaction, and optional GUI.", repo:"https://github.com/bidarx/ctxslice", docs:"https://bidarx.github.io/ctxslice/", rel:"https://github.com/bidarx/ctxslice/releases/tag/v0.2.0" },
+  { num:"03", cat:"ai", logo:"logos/envsieve.svg", name:"envsieve", meta:"Python · v0.2.0", desc:".env syntax linter, secret-free .env.example syncer, git pre-commit hook, and SARIF 2.1.0 secret leak scanner.", repo:"https://github.com/bidarx/envsieve", docs:"https://bidarx.github.io/envsieve/", rel:"https://github.com/bidarx/envsieve/releases/tag/v0.2.0" },
+  { num:"04", cat:"3d", logo:"logos/polygauge.svg", name:"polygauge", meta:"Python · v0.2.0", desc:"Pure-Python .glb, .gltf, and .obj inspector and game-ready budget auditor with mobile, web, and desktop presets.", repo:"https://github.com/bidarx/polygauge", docs:"https://bidarx.github.io/polygauge/", demo:"https://bidarx.github.io/polygauge/", rel:"https://github.com/bidarx/polygauge/releases/tag/v0.2.0" },
+  { num:"05", cat:"media", logo:"logos/cuevet.svg", name:"cuevet", meta:"Python · v0.2.0", desc:".srt/.vtt subtitle linter, encoding-aware batch converter with universal Unicode and UTF-8 support, FPS shifter, and overlap fixer.", repo:"https://github.com/bidarx/cuevet", docs:"https://bidarx.github.io/cuevet/", demo:"https://bidarx.github.io/cuevet/", rel:"https://github.com/bidarx/cuevet/releases/tag/v0.2.0" },
+  { num:"06", cat:"media", logo:"logos/video-trimmer.svg", name:"Windows Video Trimmer", meta:"C# · main", desc:"Lightweight Windows Explorer context-menu utility for fast local video trimming without launching a full editor.", repo:"https://github.com/bidarx/windows-rightclick-video-trimmer", docs:"https://github.com/bidarx/windows-rightclick-video-trimmer#readme" }
 ];
-
-let activeCat = "all";
-const grid = document.getElementById("projectGrid");
-const searchInput = document.getElementById("searchInput");
-
-function renderProjects() {
-  const q = searchInput.value.trim().toLowerCase();
-  const filtered = PROJECTS.filter(p => {
-    const catOk = activeCat === "all" || p.cat === activeCat;
-    const textOk = !q || (p.name + " " + p.desc + " " + p.tags).toLowerCase().includes(q);
-    return catOk && textOk;
-  });
-  if (!filtered.length) {
-    grid.innerHTML = '<div class="empty">No projects match your current filter.</div>';
-    return;
-  }
-  grid.innerHTML = filtered.map(p => `
-    <article class="card">
-      <div>
-        <div class="card-head">
-          <img src="${p.logo}" alt="${p.name} logo">
-          <div>
-            <h3 class="card-title"><a href="${p.repo}">${p.name}</a></h3>
-            <div class="card-meta">${p.meta}</div>
-          </div>
-        </div>
-        <p class="card-desc" style="margin-top:12px">${p.desc}</p>
+let cat = "all";
+const list = document.getElementById("indexList"), q = document.getElementById("q");
+function draw() {
+  const term = q.value.trim().toLowerCase();
+  const rows = ITEMS.filter(i => (cat === "all" || i.cat === cat) && (!term || (i.name + " " + i.desc + " " + i.meta).toLowerCase().includes(term)));
+  list.innerHTML = rows.map(i => `
+    <div class="row">
+      <div class="row-num">${i.num}</div>
+      <img src="${i.logo}" alt="${i.name} symbol">
+      <div><div class="row-name"><a href="${i.repo}">${i.name}</a></div><div class="row-meta">${i.meta}</div></div>
+      <div class="row-desc">${i.desc}</div>
+      <div class="row-links">
+        <a href="${i.docs}">${i.demo ? "Docs & Demo" : "Docs"}</a>
+        ${i.rel ? `<a href="${i.rel}">v0.2.0</a>` : ""}
       </div>
-      <div class="card-links">
-        <a href="${p.repo}">Repository</a>
-        <a href="${p.docs}">Docs</a>
-        ${p.demo ? `<a href="${p.demo}">Live Demo</a>` : ""}
-        ${p.release ? `<a href="${p.release}">Release</a>` : ""}
-      </div>
-    </article>
-  `).join("");
+    </div>`).join("");
 }
-
-document.querySelectorAll(".pill").forEach(btn => {
-  btn.addEventListener("click", () => {
-    document.querySelectorAll(".pill").forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-    activeCat = btn.dataset.cat;
-    renderProjects();
-  });
+document.querySelectorAll(".fbtn").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".fbtn").forEach(x => x.classList.remove("active"));
+  b.classList.add("active"); cat = b.dataset.cat; draw();
 });
-searchInput.addEventListener("input", renderProjects);
-
-// Theme toggle respecting prefers-color-scheme
-const rootEl = document.documentElement;
-const prefersLight = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches;
-if (prefersLight) rootEl.setAttribute("data-theme", "light");
-document.getElementById("themeToggle").addEventListener("click", () => {
-  const isLight = rootEl.getAttribute("data-theme") === "light";
-  rootEl.setAttribute("data-theme", isLight ? "dark" : "light");
-});
-
-renderProjects();
+q.oninput = draw;
+const root = document.documentElement;
+if (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) root.setAttribute("data-theme", "light");
+document.getElementById("themeBtn").onclick = () => root.setAttribute("data-theme", root.getAttribute("data-theme") === "light" ? "dark" : "light");
+draw();
 </script>
 </body>
 </html>
