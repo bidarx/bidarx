@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 176" width="460" height="176" role="img" aria-label="ctxslice">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="176" rx="14" fill="url(#cbg)"/>
+  <rect x="0.75" y="0.75" width="458.5" height="174.5" rx="14" fill="none" stroke="#d0d7de" stroke-width="1.2"/>
+  <rect x="20" y="0" width="96" height="3" rx="1.5" fill="#0284c7"/>
+
+  <!-- Icon badge -->
+  <g transform="translate(20, 20)">
+    <rect width="44" height="44" rx="10" fill="#eaeef2" stroke="#d0d7de" stroke-width="1"/>
+    <g transform="translate(4, 4)"><rect x="6" y="7" width="24" height="6" rx="2.5" fill="#0284c7"/><rect x="6" y="16" width="18" height="6" rx="2.5" fill="#0284c7" opacity="0.75"/><rect x="6" y="25" width="13" height="6" rx="2.5" fill="#3fb950"/></g>
+  </g>
+
+  <!-- Title & category -->
+  <text x="78" y="38" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.06em">AI CONTEXT TOOLING</text>
+  <text x="78" y="60" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="19" font-weight="700">ctxslice</text>
+
+  <!-- Version pill -->
+  <g transform="translate(362, 24)">
+    <rect width="78" height="24" rx="12" fill="#eaeef2" stroke="#d0d7de" stroke-width="1"/>
+    <text x="39" y="16" text-anchor="middle" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="600">v0.2.0</text>
+  </g>
+
+  <!-- Description -->
+  <text x="20" y="96" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.2">.gitignore-aware codebase context packer with presets,</text>
+  <text x="20" y="116" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="13.2">estimated token budgeting, redaction &amp; dark-mode GUI.</text>
+
+  <!-- Bottom hairline + footer -->
+  <line x1="20" y1="138" x2="440" y2="138" stroke="#d0d7de" stroke-width="1"/>
+  <text x="20" y="159" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">Python 3.10+ · CLI + GUI · MIT</text>
+  <text x="440" y="159" text-anchor="end" fill="#0284c7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" font-size="12" font-weight="600">Explore &#x2192;</text>
+</svg>

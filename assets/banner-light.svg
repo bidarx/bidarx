@@ -1,32 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Bidar — Independent Developer &amp; Open-Source Maintainer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Bidar — Independent Developer and Open-Source Maintainer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="100%" stop-color="#f6f8fa"/>
+      <stop offset="100%" stop-color="#f3f6fb"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <radialGradient id="glow1" cx="78%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#8250df" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#0969da" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#0969da"/>
       <stop offset="50%" stop-color="#8250df"/>
       <stop offset="100%" stop-color="#1a7f37"/>
     </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1f2328" stroke-opacity="0.045" stroke-width="1"/>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1f2328" stroke-opacity="0.045" stroke-width="1"/>
     </pattern>
   </defs>
-  <rect width="1200" height="280" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="280" rx="16" fill="url(#grid)"/>
-  <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="none" stroke="#d0d7de" stroke-width="1"/>
-  <rect x="56" y="48" width="56" height="4" rx="2" fill="url(#accent)"/>
-  <text x="56" y="114" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="48" font-weight="700" letter-spacing="-0.03em">Bidar</text>
-  <text x="56" y="154" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="21" font-weight="500">Independent Developer &amp; Open-Source Maintainer</text>
-  <text x="56" y="194" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="16" font-weight="400">Building lightweight tools for developers, AI workflows, game development, and digital creators.</text>
-  <g transform="translate(56, 224)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#57606a">
-    <text x="0" y="0">github.com/bidarx</text>
-    <text x="155" y="0" fill="#afb8c1">/</text>
-    <text x="176" y="0">Local-First</text>
-    <text x="275" y="0" fill="#afb8c1">/</text>
-    <text x="296" y="0">Zero-Dependency CLIs</text>
-    <text x="462" y="0" fill="#afb8c1">/</text>
-    <text x="483" y="0">MIT Licensed</text>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glow1)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="18" fill="none" stroke="#d0d7de" stroke-width="1.2"/>
+
+  <rect x="52" y="42" width="68" height="4" rx="2" fill="url(#accentLine)"/>
+
+  <g transform="translate(52, 62)">
+    <rect width="236" height="26" rx="13" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="16" cy="13" r="4" fill="#1a7f37">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="29" y="17" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">OPEN SOURCE · LOCAL-FIRST</text>
+  </g>
+
+  <text x="52" y="150" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="56" font-weight="750" letter-spacing="-0.03em">Bidar</text>
+  <text x="52" y="188" fill="#24292f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="21" font-weight="500">Independent Developer &amp; Open-Source Maintainer</text>
+  <text x="52" y="220" fill="#57606a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="15.5">Building lightweight tools for developers, AI workflows, game development, and digital creators.</text>
+
+  <g transform="translate(52, 246)">
+    <rect width="540" height="38" rx="9" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="18" cy="19" r="4" fill="#ff5f56"/>
+    <circle cx="32" cy="19" r="4" fill="#ffbd2e"/>
+    <circle cx="46" cy="19" r="4" fill="#27c93f"/>
+    <text x="66" y="23.5" fill="#0969da" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13">$</text>
+    <text x="82" y="23.5" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13">mcpvigil · ctxslice · envsieve · polygauge · cuevet</text>
+    <rect x="498" y="11" width="7" height="16" rx="1.5" fill="#0969da">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <g transform="translate(955, 160)">
+    <circle cx="0" cy="0" r="106" fill="none" stroke="#0969da" stroke-opacity="0.2" stroke-width="1" stroke-dasharray="4 6"/>
+    <circle cx="0" cy="0" r="76" fill="none" stroke="#8250df" stroke-opacity="0.22" stroke-width="1"/>
+    <g stroke-linejoin="round" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="translate" values="0,-4; 0,4; 0,-4" dur="5s" repeatCount="indefinite"/>
+      <polygon points="0,-64 56,-32 56,32 0,64 -56,32 -56,-32" fill="#ffffff" fill-opacity="0.85" stroke="url(#accentLine)" stroke-width="2.2"/>
+      <line x1="0" y1="-64" x2="0" y2="0" stroke="#0969da" stroke-opacity="0.7" stroke-width="1.6"/>
+      <line x1="56" y1="-32" x2="0" y2="0" stroke="#8250df" stroke-opacity="0.7" stroke-width="1.6"/>
+      <line x1="-56" y1="-32" x2="0" y2="0" stroke="#0969da" stroke-opacity="0.7" stroke-width="1.6"/>
+      <line x1="0" y1="0" x2="0" y2="64" stroke="#1a7f37" stroke-opacity="0.85" stroke-width="1.8"/>
+      <polygon points="0,-28 24,-14 24,14 0,28 -24,14 -24,-14" fill="#0969da" fill-opacity="0.08" stroke="#0969da" stroke-width="1.2"/>
+      <circle cx="0" cy="-64" r="4" fill="#0969da"/>
+      <circle cx="56" cy="-32" r="4" fill="#8250df"/>
+      <circle cx="56" cy="32" r="3.5" fill="#1a7f37"/>
+      <circle cx="0" cy="64" r="4" fill="#1a7f37"/>
+      <circle cx="-56" cy="32" r="3.5" fill="#0969da"/>
+      <circle cx="-56" cy="-32" r="4" fill="#8250df"/>
+      <circle cx="0" cy="0" r="4.5" fill="#1f2328"/>
+    </g>
   </g>
 </svg>
