@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" width="900" height="150" role="img" aria-label="Creative disciplines: Development, 3D Pipelines, Game Engines, VFX and Automation">
+  <rect x="0.5" y="0.5" width="899" height="149" rx="10" fill="#080B09" stroke="#1D2A22"/>
+  <path d="M884 12v6M881 15h6" stroke="#2A4033" stroke-width="1"/>
+  <path d="M16 132v6M13 135h6" stroke="#2A4033" stroke-width="1"/>
+  <text x="24" y="38" fill="#9DFF73" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.08em">01</text>
+  <text x="48" y="38" fill="#EFF4F0" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.06em">DEVELOPMENT</text>
+  <line x1="24" y1="50" x2="60" y2="50" stroke="#67E8A0" stroke-width="1.5"/>
+  <text x="24" y="76" fill="#99A99E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Python &amp; C#</text>
+  <text x="24" y="98" fill="#99A99E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Developer CLI Tools</text>
+  <text x="24" y="120" fill="#99A99E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Local-First Architecture</text>
+  <line x1="225" y1="22" x2="225" y2="128" stroke="#18231C" stroke-width="1"/>
+  <text x="249" y="38" fill="#9DFF73" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.08em">02</text>
+  <text x="273" y="38" fill="#EFF4F0" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.06em">3D PIPELINES</text>
+  <line x1="249" y1="50" x2="285" y2="50" stroke="#67E8A0" stroke-width="1.5"/>
+  <text x="249" y="76" fill="#99A99E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Blender Workflows</text>
+  <text x="249" y="98" fill="#99A99E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">glTF / GLB / OBJ</text>
+  <text x="249" y="120" fill="#99A99E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Asset Optimization</text>
+  <line x1="450" y1="22" x2="450" y2="128" stroke="#18231C" stroke-width="1"/>
+  <text x="474" y="38" fill="#9DFF73" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.08em">03</text>
+  <text x="498" y="38" fill="#EFF4F0" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.06em">GAME ENGINES</text>
+  <line x1="474" y1="50" x2="510" y2="50" stroke="#67E8A0" stroke-width="1.5"/>
+  <text x="474" y="76" fill="#99A99E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Unity &amp; Unreal Engine</text>
+  <text x="474" y="98" fill="#99A99E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Godot Engine</text>
+  <text x="474" y="120" fill="#99A99E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Real-Time Pipelines</text>
+  <line x1="675" y1="22" x2="675" y2="128" stroke="#18231C" stroke-width="1"/>
+  <text x="699" y="38" fill="#9DFF73" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600" letter-spacing="0.08em">04</text>
+  <text x="723" y="38" fill="#EFF4F0" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.06em">VFX &amp; AUTOMATION</text>
+  <line x1="699" y1="50" x2="735" y2="50" stroke="#67E8A0" stroke-width="1.5"/>
+  <text x="699" y="76" fill="#99A99E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">After Effects &amp; VFX</text>
+  <text x="699" y="98" fill="#99A99E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Media Processing</text>
+  <text x="699" y="120" fill="#99A99E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Creative Automation</text>
+</svg>
