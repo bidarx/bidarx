@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" width="100%" alt="Animated terminal: I build things that work. Code, motion, and 3D tools.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-hero-dark-v2.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-hero-light-v2.svg">
+  <img src="assets/terminal-hero-dark-v2.svg" width="100%" alt="Animated terminal: I build things that work. Code, motion, and 3D tools.">
 </picture>
 
 <p align="center">
