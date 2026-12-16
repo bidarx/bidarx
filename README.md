@@ -1,77 +1,92 @@
-<a href="https://bidarx.github.io/bidarx/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img alt="BIDAR — Independent Developer, Open-Source Maintainer, Visual Effects Artist" src="assets/banner-dark.svg" width="100%">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-dark.svg" width="100%" alt="BIDARX — code, 3D and creative tools">
+</picture>
 
-<br>
+### Building useful software at the intersection of code and creativity.
 
-I am an independent developer and visual effects artist based in the Netherlands. My open-source work focuses on small, zero-dependency utilities that solve concrete problems across AI workflows, 3D asset pipelines, and media processing—built to run locally without accounts or telemetry.
+I'm **Bidar**, an independent developer and visual effects artist based in the Netherlands. I build small, practical tools for developer workflows, 3D assets, and media production.
 
-<p>
-  <a href="https://bidarx.github.io/bidarx/"><strong>Portfolio</strong></a> &nbsp;/&nbsp;
-  <a href="https://www.bidarvfx.com/">bidarvfx.com</a> &nbsp;/&nbsp;
-  <a href="https://youtube.com/@bidarvfx">YouTube</a> &nbsp;/&nbsp;
-  <a href="https://instagram.com/bidarvfx">Instagram</a> &nbsp;/&nbsp;
-  <a href="https://tiktok.com/@bidarvfx">TikTok</a> &nbsp;/&nbsp;
-  <a href="mailto:bidarvfx@gmail.com">bidarvfx@gmail.com</a>
-</p>
+**My approach:** local-first software, straightforward interfaces, no unnecessary dependencies. I also work with Blender, After Effects, and game engines.
+
+[**Explore my work ↗**](https://bidarx.github.io/bidarx/) &nbsp;&nbsp; [Website](https://www.bidarvfx.com/) &nbsp;&nbsp; [YouTube](https://youtube.com/@bidarvfx) &nbsp;&nbsp; [Instagram](https://instagram.com/bidarvfx) &nbsp;&nbsp; [TikTok](https://tiktok.com/@bidarvfx) &nbsp;&nbsp; [Email](mailto:bidarvfx@gmail.com)
 
 ---
 
-### SELECTED WORK / OPEN SOURCE
+### 01 / Featured tools
 
-#### <img src="assets/logos/mcpvigil.svg" width="24" height="24" alt="mcpvigil symbol" valign="middle">&nbsp;&nbsp;`01` / [mcpvigil](https://github.com/bidarx/mcpvigil) &nbsp;<sub>`v0.2.1` · Python 3.10+ · Zero Dependencies · MIT</sub>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Static MCP configuration auditor for JSON and OpenAI Codex TOML files with secret detection, safe dry-run fixes, automatic backups, HTML/SARIF 2.1.0 reports, and cross-client drift diffing.
+#### <img src="assets/logos/mcpvigil.svg" width="26" alt="" /> [mcpvigil](https://github.com/bidarx/mcpvigil)
 
-```text
-$ mcpvigil check mcp.json
-WARNING MCP006  mcp.json [mcpServers.demo.command]   Executable not found on PATH
-ERROR   MCP008  mcp.json [mcpServers.demo.env.KEY]   Hardcoded OpenAI API Key (sk-p...3456)
-WARNING MCP009  mcp.json [mcpServers.demo.autoApprove] Wildcard tool approval enabled
-Summary: 1 error(s), 2 warning(s), 0 info
+**Inspect MCP configurations without running MCP servers.**
+
+Audit JSON and Codex TOML configurations, spot risky settings, compare clients, and preview JSON fixes before applying them.
+
+`Python 3.10+` · `CLI` · `MIT`
+
+[Source](https://github.com/bidarx/mcpvigil) · [Docs](https://bidarx.github.io/mcpvigil/) · [Releases](https://github.com/bidarx/mcpvigil/releases)
+
+[![mcpvigil tests](https://github.com/bidarx/mcpvigil/actions/workflows/ci.yml/badge.svg)](https://github.com/bidarx/mcpvigil/actions/workflows/ci.yml)
+
+</td>
+<td width="50%" valign="top">
+
+#### <img src="assets/logos/ctxslice.svg" width="26" alt="" /> [ctxslice](https://github.com/bidarx/ctxslice)
+
+**Give AI coding tools the context they actually need.**
+
+Package repository files with git-aware filtering, estimated token budgets, and secret redaction.
+
+`Python 3.10+` · `CLI + GUI` · `MIT`
+
+[Source](https://github.com/bidarx/ctxslice) · [Docs](https://bidarx.github.io/ctxslice/) · [Releases](https://github.com/bidarx/ctxslice/releases)
+
+[![ctxslice tests](https://github.com/bidarx/ctxslice/actions/workflows/ci.yml/badge.svg)](https://github.com/bidarx/ctxslice/actions/workflows/ci.yml)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+```bash
+mcpvigil check --discover
+mcpvigil fix mcp.json # preview only
 ```
 
-[Repository](https://github.com/bidarx/mcpvigil) &nbsp;·&nbsp; [Documentation](https://bidarx.github.io/mcpvigil/) &nbsp;·&nbsp; [Release v0.2.1](https://github.com/bidarx/mcpvigil/releases/tag/v0.2.1) &nbsp;&nbsp; [![mcpvigil CI](https://github.com/bidarx/mcpvigil/actions/workflows/ci.yml/badge.svg)](https://github.com/bidarx/mcpvigil/actions/workflows/ci.yml)
+</td>
+<td width="50%" valign="top">
 
-<br>
-
-#### <img src="assets/logos/ctxslice.svg" width="24" height="24" alt="ctxslice symbol" valign="middle">&nbsp;&nbsp;`02` / [ctxslice](https://github.com/bidarx/ctxslice) &nbsp;<sub>`v0.2.1` · Python 3.10+ · CLI + Tkinter GUI · MIT</sub>
-
-`.gitignore`-aware codebase context packer with presets, git-tracked filtering, estimated token budgeting, automatic secret redaction, and Markdown/XML export.
-
-```text
-$ ctxslice ./src --stats
-ctxslice v0.2.1 — 4 file(s), ~1,240 estimated tokens (heuristic)
-  ~512 tok   148 lines  ctxslice/packer.py
-  ~310 tok    98 lines  ctxslice/cli.py
+```bash
+ctxslice --help
 ```
 
-[Repository](https://github.com/bidarx/ctxslice) &nbsp;·&nbsp; [Documentation](https://bidarx.github.io/ctxslice/) &nbsp;·&nbsp; [Release v0.2.1](https://github.com/bidarx/ctxslice/releases/tag/v0.2.1) &nbsp;&nbsp; [![ctxslice CI](https://github.com/bidarx/ctxslice/actions/workflows/ci.yml/badge.svg)](https://github.com/bidarx/ctxslice/actions/workflows/ci.yml)
+</td>
+</tr>
+</table>
 
-<br>
+### 02 / More projects
 
-#### INDEX `03` — `06`
-
-| # | Project | Description | Stack / Release | Links &amp; Status |
-|---|---|---|---|---|
-| `03` | <img src="assets/logos/envsieve.svg" width="20" height="20" alt="envsieve symbol" valign="middle">&nbsp; **[envsieve](https://github.com/bidarx/envsieve)** | `.env` syntax linter, secret-free `.env.example` syncer, git pre-commit hook, and SARIF 2.1.0 secret scanner. | Python · `v0.2.1` | [Docs](https://bidarx.github.io/envsieve/) · [Release](https://github.com/bidarx/envsieve/releases/tag/v0.2.1)<br>[![CI](https://github.com/bidarx/envsieve/actions/workflows/ci.yml/badge.svg)](https://github.com/bidarx/envsieve/actions/workflows/ci.yml) |
-| `04` | <img src="assets/logos/polygauge.svg" width="20" height="20" alt="polygauge symbol" valign="middle">&nbsp; **[polygauge](https://github.com/bidarx/polygauge)** | Pure-Python `.glb`, `.gltf`, and `.obj` inspector and game-ready budget auditor with mobile, web, and desktop presets. | Python · `v0.2.1` | [Docs &amp; Live Demo](https://bidarx.github.io/polygauge/) · [Release](https://github.com/bidarx/polygauge/releases/tag/v0.2.1)<br>[![CI](https://github.com/bidarx/polygauge/actions/workflows/ci.yml/badge.svg)](https://github.com/bidarx/polygauge/actions/workflows/ci.yml) |
-| `05` | <img src="assets/logos/cuevet.svg" width="20" height="20" alt="cuevet symbol" valign="middle">&nbsp; **[cuevet](https://github.com/bidarx/cuevet)** | `.srt`/`.vtt` subtitle linter, encoding-aware batch converter with universal Unicode and UTF-8 support, FPS shifter, and overlap fixer. | Python · `v0.2.1` | [Docs &amp; Live Demo](https://bidarx.github.io/cuevet/) · [Release](https://github.com/bidarx/cuevet/releases/tag/v0.2.1)<br>[![CI](https://github.com/bidarx/cuevet/actions/workflows/ci.yml/badge.svg)](https://github.com/bidarx/cuevet/actions/workflows/ci.yml) |
-| `06` | <img src="assets/logos/video-trimmer.svg" width="20" height="20" alt="Windows Video Trimmer symbol" valign="middle">&nbsp; **[Windows Video Trimmer](https://github.com/bidarx/windows-rightclick-video-trimmer)** | Lightweight Windows Explorer context-menu utility for fast local video trimming without launching a full editor. | C# · `main` | [Repository](https://github.com/bidarx/windows-rightclick-video-trimmer) · [Docs](https://github.com/bidarx/windows-rightclick-video-trimmer#readme) |
+| Project | What it does | Try it |
+|:--|:--|:--|
+| <img src="assets/logos/polygauge.svg" width="20" alt="" /> **[polygauge](https://github.com/bidarx/polygauge)** | Inspect GLB, glTF and OBJ assets against 3D performance budgets. | [Browser demo](https://bidarx.github.io/polygauge/) · [Release](https://github.com/bidarx/polygauge/releases) |
+| <img src="assets/logos/cuevet.svg" width="20" alt="" /> **[cuevet](https://github.com/bidarx/cuevet)** | Check, shift and convert SRT/VTT subtitles. | [Browser demo](https://bidarx.github.io/cuevet/) · [Release](https://github.com/bidarx/cuevet/releases) |
+| <img src="assets/logos/envsieve.svg" width="20" alt="" /> **[envsieve](https://github.com/bidarx/envsieve)** | Lint `.env` files and check for potential credential leaks. | [Docs](https://bidarx.github.io/envsieve/) · [Release](https://github.com/bidarx/envsieve/releases) |
+| <img src="assets/logos/video-trimmer.svg" width="20" alt="" /> **[Windows Video Trimmer](https://github.com/bidarx/windows-rightclick-video-trimmer)** | Trim video directly from the Windows context menu. | [Source & setup](https://github.com/bidarx/windows-rightclick-video-trimmer#readme) |
 
 ---
 
-### EXPERTISE
+### 03 / What I work with
 
-**SOFTWARE &amp; AI**  
-Python, C#, AI tooling, developer utilities
+**Development** &nbsp; Python · C# · developer tooling · local-first workflows
 
-**REAL-TIME &amp; 3D**  
-Blender, game development, asset pipelines
+**3D & games** &nbsp; Blender · Unity · Unreal Engine · Godot · asset pipelines
 
-**VISUAL EFFECTS &amp; MEDIA**  
-After Effects, visual effects, media processing
+**Motion & media** &nbsp; After Effects · video editing · visual effects · media automation
+
+---
+
+<sub>Working on something similar? Explore a repository, open an issue, or reach out at [bidarvfx@gmail.com](mailto:bidarvfx@gmail.com). Built for real-world use, improved through feedback.</sub>
