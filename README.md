@@ -1,32 +1,8 @@
-<table>
-<tr>
-<td width="43%" align="center" valign="middle">
+### BIDARX
 
-<img src="assets/portrait-360.gif" width="300" alt="Code-generated green point-cloud portrait rotating 360 degrees" />
+**Independent developer · VFX artist · 3D & creative tools**
 
-</td>
-<td width="57%" valign="middle">
-
-### `~/bidarx / identity`
-
-# BIDARX
-
-**Independent Developer · VFX Artist**
-
-```text
-> location  Netherlands
-> focus     Open-source tools
-> creative  3D / Games / Motion
-> style     Local-first
-```
-
-[**PORTFOLIO**](https://bidarx.github.io/bidarx/) · [**WEBSITE**](https://www.bidarvfx.com/)
-
-[YouTube](https://youtube.com/@bidarvfx) · [Instagram](https://instagram.com/bidarvfx) · [Contact](mailto:bidarvfx@gmail.com)
-
-</td>
-</tr>
-</table>
+[Portfolio](https://bidarx.github.io/bidarx/) · [Website](https://www.bidarvfx.com/) · [YouTube](https://youtube.com/@bidarvfx) · [Instagram](https://instagram.com/bidarvfx) · [Contact](mailto:bidarvfx@gmail.com)
 
 ---
 
