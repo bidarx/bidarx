@@ -27,5 +27,6 @@ jobs:
           git add assets/portrait-360.gif
           if ! git diff --cached --quiet; then
             git commit -m "Render 360-degree point-cloud portrait GIF"
-            git push
+            git pull --rebase origin feature/embedded-rotating-portrait
+            git push origin HEAD:feature/embedded-rotating-portrait
           fi
