@@ -1,24 +1,32 @@
-<div align="center">
+<table>
+<tr>
+<td width="43%" align="center" valign="middle">
 
-### `BIDARX / CREATIVE SYSTEMS`
+<img src="assets/portrait-360.gif" width="300" alt="Code-generated green point-cloud portrait rotating 360 degrees" />
+
+</td>
+<td width="57%" valign="middle">
+
+### `~/bidarx / identity`
 
 # BIDARX
 
-**Independent developer · 3D · VFX**
+**Independent Developer · VFX Artist**
 
-**[▶ EXPLORE MY 360° CODE-GENERATED PORTRAIT](https://bidarx.github.io/bidarx/portrait.html)**
+```text
+> location  Netherlands
+> focus     Open-source tools
+> creative  3D / Games / Motion
+> style     Local-first
+```
 
-<sub>Real-time point cloud · Drag to rotate · Black / Neon Green</sub>
+[**PORTFOLIO**](https://bidarx.github.io/bidarx/) · [**WEBSITE**](https://www.bidarvfx.com/)
 
-</div>
+[YouTube](https://youtube.com/@bidarvfx) · [Instagram](https://instagram.com/bidarvfx) · [Contact](mailto:bidarvfx@gmail.com)
 
-<p align="center">
-  <a href="https://bidarx.github.io/bidarx/"><strong>PORTFOLIO</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.bidarvfx.com/">WEBSITE</a> &nbsp;·&nbsp;
-  <a href="https://youtube.com/@bidarvfx">YOUTUBE</a> &nbsp;·&nbsp;
-  <a href="https://instagram.com/bidarvfx">INSTAGRAM</a> &nbsp;·&nbsp;
-  <a href="mailto:bidarvfx@gmail.com">CONTACT</a>
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
