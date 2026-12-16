@@ -1,43 +1,113 @@
-### BIDARX
+<a href="https://bidarx.github.io/bidarx/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.webp">
+    <img alt="Bidar — Independent creative developer building software, 3D pipelines, and visual effects tools engineered with restraint." src="assets/hero-dark.webp" width="100%">
+  </picture>
+</a>
 
-**Independent developer · VFX artist · 3D & creative tools**
+<br>
 
-[Portfolio](https://bidarx.github.io/bidarx/) · [Website](https://www.bidarvfx.com/) · [YouTube](https://youtube.com/@bidarvfx) · [Instagram](https://instagram.com/bidarvfx) · [Contact](mailto:bidarvfx@gmail.com)
+**Bidar** — Independent developer, VFX artist, and creative technologist based in the Netherlands.  
+I build lightweight, local-first software across Python, C#, real-time 3D pipelines, and visual effects automation—practical tools crafted for developers, technical artists, and digital creators.
+
+[Portfolio](https://bidarx.github.io/bidarx/) &nbsp;&middot;&nbsp; [bidarvfx.com](https://www.bidarvfx.com/) &nbsp;&middot;&nbsp; [YouTube](https://youtube.com/@bidarvfx) &nbsp;&middot;&nbsp; [Instagram](https://instagram.com/bidarvfx) &nbsp;&middot;&nbsp; [Contact](mailto:bidarvfx@gmail.com)
 
 ---
 
-### `$ ls ~/projects`
+### Featured Work
 
-I’m **Bidar**, an independent developer and VFX artist in the Netherlands. I make lightweight, local-first tools for people who code, build games, and create media.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/bidarx/mcpvigil">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/cards/mcpvigil-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/cards/mcpvigil-light.svg">
+          <img alt="mcpvigil — Audits MCP server configs for exposed secrets, broken paths, and risky rules." src="assets/cards/mcpvigil-dark.svg" width="100%">
+        </picture>
+      </a>
+      <br>
+      <sub><a href="https://github.com/bidarx/mcpvigil"><strong>Repository</strong></a> &nbsp;&middot;&nbsp; <a href="https://bidarx.github.io/mcpvigil/">Documentation</a> &nbsp;&middot;&nbsp; <a href="https://github.com/bidarx/mcpvigil/releases/tag/v0.2.1">v0.2.1</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/bidarx/ctxslice">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/cards/ctxslice-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/cards/ctxslice-light.svg">
+          <img alt="ctxslice — Packages repository code into clean, bounded prompts for AI coding tools." src="assets/cards/ctxslice-dark.svg" width="100%">
+        </picture>
+      </a>
+      <br>
+      <sub><a href="https://github.com/bidarx/ctxslice"><strong>Repository</strong></a> &nbsp;&middot;&nbsp; <a href="https://bidarx.github.io/ctxslice/">Documentation</a> &nbsp;&middot;&nbsp; <a href="https://github.com/bidarx/ctxslice/releases/tag/v0.2.1">v0.2.1</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/bidarx/polygauge">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/cards/polygauge-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/cards/polygauge-light.svg">
+          <img alt="polygauge — Checks GLB, glTF, and OBJ geometry and textures against game budgets." src="assets/cards/polygauge-dark.svg" width="100%">
+        </picture>
+      </a>
+      <br>
+      <sub><a href="https://github.com/bidarx/polygauge"><strong>Repository</strong></a> &nbsp;&middot;&nbsp; <a href="https://bidarx.github.io/polygauge/">Live Demo &amp; Docs</a> &nbsp;&middot;&nbsp; <a href="https://github.com/bidarx/polygauge/releases/tag/v0.2.1">v0.2.1</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/bidarx/cuevet">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/cards/cuevet-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/cards/cuevet-light.svg">
+          <img alt="cuevet — Detects overlaps, reading-speed flaws, and encoding issues in SRT/VTT files." src="assets/cards/cuevet-dark.svg" width="100%">
+        </picture>
+      </a>
+      <br>
+      <sub><a href="https://github.com/bidarx/cuevet"><strong>Repository</strong></a> &nbsp;&middot;&nbsp; <a href="https://bidarx.github.io/cuevet/">Live Demo &amp; Docs</a> &nbsp;&middot;&nbsp; <a href="https://github.com/bidarx/cuevet/releases/tag/v0.2.1">v0.2.1</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/bidarx/envsieve">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/cards/envsieve-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/cards/envsieve-light.svg">
+          <img alt="envsieve — Catches .env syntax errors, missing keys, and accidental secret leaks." src="assets/cards/envsieve-dark.svg" width="100%">
+        </picture>
+      </a>
+      <br>
+      <sub><a href="https://github.com/bidarx/envsieve"><strong>Repository</strong></a> &nbsp;&middot;&nbsp; <a href="https://bidarx.github.io/envsieve/">Documentation</a> &nbsp;&middot;&nbsp; <a href="https://github.com/bidarx/envsieve/releases/tag/v0.2.1">v0.2.1</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/bidarx/windows-rightclick-video-trimmer">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/cards/video-trimmer-dark.svg">
+          <source media="(prefers-color-scheme: light)" srcset="assets/cards/video-trimmer-light.svg">
+          <img alt="Windows Video Trimmer — Trims local video clips straight from the Windows Explorer right-click menu." src="assets/cards/video-trimmer-dark.svg" width="100%">
+        </picture>
+      </a>
+      <br>
+      <sub><a href="https://github.com/bidarx/windows-rightclick-video-trimmer"><strong>Repository</strong></a> &nbsp;&middot;&nbsp; <a href="https://github.com/bidarx/windows-rightclick-video-trimmer#readme">Overview</a></sub>
+    </td>
+  </tr>
+</table>
 
-| Project | Why it exists | Links |
-|:--|:--|:--|
-| <img src="assets/logos/mcpvigil.svg" width="22" alt="" /> **[mcpvigil](https://github.com/bidarx/mcpvigil)** | Find risky MCP settings, compare configs, and preview safe fixes. | [Docs](https://bidarx.github.io/mcpvigil/) · [Code](https://github.com/bidarx/mcpvigil) |
-| <img src="assets/logos/ctxslice.svg" width="22" alt="" /> **[ctxslice](https://github.com/bidarx/ctxslice)** | Package useful code context for AI tools without dragging in everything. | [Docs](https://bidarx.github.io/ctxslice/) · [Code](https://github.com/bidarx/ctxslice) |
-| <img src="assets/logos/polygauge.svg" width="22" alt="" /> **[polygauge](https://github.com/bidarx/polygauge)** | Check GLB, glTF and OBJ asset budgets before shipping a game. | [Live demo](https://bidarx.github.io/polygauge/) · [Code](https://github.com/bidarx/polygauge) |
-| <img src="assets/logos/cuevet.svg" width="22" alt="" /> **[cuevet](https://github.com/bidarx/cuevet)** | Inspect, shift and convert SRT/VTT subtitle files. | [Live demo](https://bidarx.github.io/cuevet/) · [Code](https://github.com/bidarx/cuevet) |
-| <img src="assets/logos/envsieve.svg" width="22" alt="" /> **[envsieve](https://github.com/bidarx/envsieve)** | Catch environment configuration mistakes and potential leaked secrets. | [Docs](https://bidarx.github.io/envsieve/) · [Code](https://github.com/bidarx/envsieve) |
-| <img src="assets/logos/video-trimmer.svg" width="22" alt="" /> **[Windows Video Trimmer](https://github.com/bidarx/windows-rightclick-video-trimmer)** | Trim local video directly from Windows Explorer. | [Code](https://github.com/bidarx/windows-rightclick-video-trimmer) |
+<sub>Also maintaining <a href="https://github.com/bidarx/repolens"><strong>repolens</strong></a> (<a href="https://bidarx.github.io/repolens/">Live App</a>), a client-side GitHub REST API repository analytics dashboard.</sub>
 
-### `$ ./featured --run`
+---
 
-```bash
-# Audit MCP configs without launching any MCP servers
-mcpvigil check --discover
+### Creative Disciplines
 
-# Review potential config changes before writing anything
-mcpvigil fix mcp.json
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/disciplines-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/disciplines-light.svg">
+  <img alt="Creative disciplines: Development (Python, C#, CLI Tools), 3D Pipelines (Blender, glTF/GLB/OBJ), Game Engines (Unity, Unreal Engine, Godot), and VFX & Automation (After Effects, Media Processing)." src="assets/disciplines-dark.svg" width="100%">
+</picture>
 
-# Inspect 3D asset limits
-polygauge --help
-```
+---
 
-[![mcpvigil CI](https://github.com/bidarx/mcpvigil/actions/workflows/ci.yml/badge.svg)](https://github.com/bidarx/mcpvigil/actions/workflows/ci.yml)
-[![ctxslice CI](https://github.com/bidarx/ctxslice/actions/workflows/ci.yml/badge.svg)](https://github.com/bidarx/ctxslice/actions/workflows/ci.yml)
-[![polygauge CI](https://github.com/bidarx/polygauge/actions/workflows/ci.yml/badge.svg)](https://github.com/bidarx/polygauge/actions/workflows/ci.yml)
+### Connect
 
-### `$ cat toolkit.txt`
+[Portfolio](https://bidarx.github.io/bidarx/) &nbsp;&middot;&nbsp; [Website](https://www.bidarvfx.com/) &nbsp;&middot;&nbsp; [GitHub](https://github.com/bidarx) &nbsp;&middot;&nbsp; [YouTube](https://youtube.com/@bidarvfx) &nbsp;&middot;&nbsp; [Instagram](https://instagram.com/bidarvfx) &nbsp;&middot;&nbsp; [bidarvfx@gmail.com](mailto:bidarvfx@gmail.com)
 
-`Python` · `C#` · `Blender` · `After Effects` · `Unity` · `Unreal Engine` · `Godot`
-
-<sub>Working on something similar? Start a discussion in a repository or <a href="mailto:bidarvfx@gmail.com">get in touch</a>. All projects are developed openly; feedback and reproducible bug reports are welcome.</sub>
+<sub>All tools are developed openly under permissive licenses without telemetry or account requirements. Reproducible bug reports, pull requests, and technical discussions are always welcome.</sub>

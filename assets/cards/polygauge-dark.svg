@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 216" width="432" height="216" role="img" aria-label="polygauge — Checks GLB, glTF, and OBJ geometry and textures against game budgets.">
+  <rect x="0.5" y="0.5" width="431" height="215" rx="10" fill="#0B100D" stroke="#1D2A22"/>
+
+  <!-- Subtle corner reticle -->
+  <path d="M416 12v6M413 15h6" stroke="#2A4033" stroke-width="1"/>
+
+  <!-- Header row -->
+  <g transform="translate(22, 22)">
+    <g transform="translate(0, 1)"><polygon points="10,2.5 17.5,16.5 2.5,16.5" fill="none" stroke="#9DFF73" stroke-width="1.5" stroke-linejoin="round"/><line x1="10" y1="2.5" x2="10" y2="16.5" stroke="#67E8A0" stroke-width="1.2"/><line x1="6.2" y1="9.5" x2="13.8" y2="9.5" stroke="#67E8A0" stroke-width="1.2"/></g>
+    <text x="28" y="16" fill="#67E8A0" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5" font-weight="600">03</text>
+    <text x="50" y="16.5" fill="#EFF4F0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="-0.01em">polygauge</text>
+  </g>
+
+  <!-- Stack tag -->
+  <rect x="276" y="21" width="128" height="22" rx="4" fill="#121C16" stroke="#213227"/>
+  <text x="340" y="35.5" text-anchor="middle" fill="#95A99C" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5">Python · Web Demo</text>
+
+  <line x1="22" y1="56" x2="410" y2="56" stroke="#18231C" stroke-width="1"/>
+
+  <!-- Problem statement -->
+  <text x="22" y="82" fill="#B7C4BC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5">Checks GLB, glTF, and OBJ geometry</text>
+  <text x="22" y="102" fill="#B7C4BC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13.5">and textures against game budgets.</text>
+
+  <!-- Audience -->
+  <text x="22" y="135" fill="#73877B" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="10" letter-spacing="0.08em">BUILT FOR</text>
+  <text x="94" y="135" fill="#DCE5DF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500">Game developers &amp; 3D technical artists</text>
+
+  <!-- Strongest feature -->
+  <line x1="22" y1="154" x2="410" y2="154" stroke="#18231C" stroke-width="1"/>
+  <rect x="22" y="170" width="3" height="22" rx="1.5" fill="#9DFF73"/>
+  <text x="34" y="185" fill="#9DFF73" font-family="ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Consolas, monospace" font-size="11.5">Mobile, web &amp; desktop presets + HTML report</text>
+</svg>
