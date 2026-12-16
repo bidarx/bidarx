@@ -1,32 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="BIDAR — Independent Developer, Open-Source Maintainer, Visual Effects Artist">
-  <rect width="1200" height="320" fill="#101010"/>
-  <rect x="0.5" y="0.5" width="1199" height="319" fill="none" stroke="#262626" stroke-width="1"/>
-
-  <!-- Top Swiss index bar -->
-  <line x1="48" y1="54" x2="1152" y2="54" stroke="#262626" stroke-width="1"/>
-  <text x="48" y="36" fill="#777777" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.14em">BIDARX / INDEX 2026</text>
-  <text x="1152" y="36" text-anchor="end" fill="#777777" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.14em">OPEN SOURCE · LOCAL-FIRST</text>
-
-  <!-- Vertical structural divider -->
-  <line x1="650" y1="54" x2="650" y2="274" stroke="#262626" stroke-width="1"/>
-
-  <!-- Oversized typographic signature -->
-  <text x="44" y="218" fill="#F2F0EB" font-family="'Helvetica Neue', Helvetica, Arial, -apple-system, BlinkMacSystemFont, sans-serif" font-size="136" font-weight="800" letter-spacing="-0.045em">BIDAR<tspan fill="#E5FF54">.</tspan></text>
-
-  <!-- Asymmetric right editorial column -->
-  <g transform="translate(690, 96)">
-    <rect x="0" y="-12" width="28" height="3" fill="#E5FF54"/>
-    <text x="0" y="18" fill="#F2F0EB" font-family="'Helvetica Neue', Helvetica, Arial, -apple-system, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.01em">Independent Developer</text>
-    <text x="0" y="46" fill="#F2F0EB" font-family="'Helvetica Neue', Helvetica, Arial, -apple-system, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.01em">Open-Source Maintainer</text>
-    <text x="0" y="74" fill="#F2F0EB" font-family="'Helvetica Neue', Helvetica, Arial, -apple-system, sans-serif" font-size="18" font-weight="600" letter-spacing="-0.01em">Visual Effects Artist</text>
-
-    <line x1="0" y1="100" x2="462" y2="100" stroke="#262626" stroke-width="1"/>
-    <text x="0" y="130" fill="#999999" font-family="'Helvetica Neue', Helvetica, Arial, -apple-system, sans-serif" font-size="14.5">Building practical software for developers</text>
-    <text x="0" y="152" fill="#999999" font-family="'Helvetica Neue', Helvetica, Arial, -apple-system, sans-serif" font-size="14.5">and digital creators.</text>
-  </g>
-
-  <!-- Bottom rule -->
-  <line x1="48" y1="274" x2="1152" y2="274" stroke="#262626" stroke-width="1"/>
-  <text x="48" y="298" fill="#777777" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.08em">GITHUB.COM/BIDARX</text>
-  <text x="1152" y="298" text-anchor="end" fill="#777777" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.08em">MIT LICENSED · ZERO TELEMETRY</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="BIDARX, independent developer and visual effects artist. Building useful software.">
+<rect width="1200" height="360" fill="#0B0D10"/>
+<g stroke="#2D383B" fill="none" stroke-width="1"><path d="M40 43H1160M40 317H1160M40 43V317M1160 43V317M744 43V317"/><path d="M40 78H1160M744 279H1160"/></g>
+<rect x="41" y="44" width="701" height="33" fill="#141A1D"/>
+<text x="58" y="65" font-family="Consolas, Menlo, monospace" font-size="12" font-weight="700" fill="#98A3A6" letter-spacing="2">BIDARX / INDEPENDENT BUILD LOG</text>
+<text x="720" y="65" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="12" fill="#98A3A6">001</text>
+<text x="54" y="231" font-family="Arial, Helvetica, sans-serif" font-size="142" font-weight="900" letter-spacing="-11" fill="#F4F4EF">BIDAR<tspan fill="#B7F45A">X</tspan></text>
+<rect x="57" y="255" width="37" height="5" fill="#B7F45A"/>
+<text x="112" y="263" font-family="Consolas, Menlo, monospace" font-size="17" fill="#F4F4EF">CODE / 3D / CREATIVE TOOLS</text>
+<g transform="translate(949 176)" fill="none" stroke="#2D383B" stroke-width="1">
+<circle r="105"/><circle r="72"/><circle r="39"/><path d="M-129 0H129M0-129V129M-88-88L88 88M-88 88L88-88"/>
+<path d="M-106 -53A118 118 0 0 1 98 67" stroke="#B7F45A" stroke-width="4" stroke-linecap="round"/>
+<circle cx="0" cy="0" r="13" fill="#B7F45A" stroke="none"/>
+<circle cx="0" cy="0" r="5" fill="#0B0D10" stroke="none"/>
+<path d="M84-84h21m-10-10v20" stroke="#B7F45A" stroke-width="2"/>
+</g>
+<text x="770" y="305" font-family="Consolas, Menlo, monospace" font-size="12" letter-spacing="1" fill="#98A3A6">LOCAL-FIRST  /  OPEN SOURCE  /  NETHERLANDS</text>
+<text x="57" y="339" font-family="Consolas, Menlo, monospace" font-size="11" fill="#98A3A6">GITHUB.COM/BIDARX</text>
+<text x="1147" y="339" text-anchor="end" font-family="Consolas, Menlo, monospace" font-size="11" fill="#98A3A6">BUILD THINGS THAT WORK.</text>
 </svg>
