@@ -1,8 +1,8 @@
 <a href="https://bidarx.github.io/bidarx/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.webp">
-    <img alt="Bidar — Independent creative developer building software, 3D pipelines, and visual effects tools engineered with restraint." src="assets/hero-dark.webp" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-v2.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light-v2.webp">
+    <img alt="Bidar — Independent creative developer building software, 3D pipelines, and visual effects tools engineered with restraint." src="assets/hero-dark-v2.webp" width="100%">
   </picture>
 </a>
 
