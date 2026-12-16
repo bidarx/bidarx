@@ -1,8 +1,16 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-hero-dark-v2.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-hero-light-v2.svg">
-  <img src="assets/terminal-hero-dark-v2.svg" width="100%" alt="Animated terminal: I build things that work. Code, motion, and 3D tools.">
-</picture>
+<div align="center">
+
+### `BIDARX / CREATIVE SYSTEMS`
+
+# BIDARX
+
+**Independent developer · 3D · VFX**
+
+**[▶ EXPLORE MY 360° CODE-GENERATED PORTRAIT](https://bidarx.github.io/bidarx/portrait.html)**
+
+<sub>Real-time point cloud · Drag to rotate · Black / Neon Green</sub>
+
+</div>
 
 <p align="center">
   <a href="https://bidarx.github.io/bidarx/"><strong>PORTFOLIO</strong></a> &nbsp;·&nbsp;
