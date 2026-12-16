@@ -1,92 +1,51 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" width="100%" alt="BIDARX — code, 3D and creative tools">
+  <img src="assets/banner-dark.svg" width="100%" alt="Animated terminal: I build things that work. Code, motion, and 3D tools.">
 </picture>
 
-### Building useful software at the intersection of code and creativity.
-
-I'm **Bidar**, an independent developer and visual effects artist based in the Netherlands. I build small, practical tools for developer workflows, 3D assets, and media production.
-
-**My approach:** local-first software, straightforward interfaces, no unnecessary dependencies. I also work with Blender, After Effects, and game engines.
-
-[**Explore my work ↗**](https://bidarx.github.io/bidarx/) &nbsp;&nbsp; [Website](https://www.bidarvfx.com/) &nbsp;&nbsp; [YouTube](https://youtube.com/@bidarvfx) &nbsp;&nbsp; [Instagram](https://instagram.com/bidarvfx) &nbsp;&nbsp; [TikTok](https://tiktok.com/@bidarvfx) &nbsp;&nbsp; [Email](mailto:bidarvfx@gmail.com)
+<p align="center">
+  <a href="https://bidarx.github.io/bidarx/"><strong>PORTFOLIO</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.bidarvfx.com/">WEBSITE</a> &nbsp;·&nbsp;
+  <a href="https://youtube.com/@bidarvfx">YOUTUBE</a> &nbsp;·&nbsp;
+  <a href="https://instagram.com/bidarvfx">INSTAGRAM</a> &nbsp;·&nbsp;
+  <a href="mailto:bidarvfx@gmail.com">CONTACT</a>
+</p>
 
 ---
 
-### 01 / Featured tools
+### `$ ls ~/projects`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I’m **Bidar**, an independent developer and VFX artist in the Netherlands. I make lightweight, local-first tools for people who code, build games, and create media.
 
-#### <img src="assets/logos/mcpvigil.svg" width="26" alt="" /> [mcpvigil](https://github.com/bidarx/mcpvigil)
-
-**Inspect MCP configurations without running MCP servers.**
-
-Audit JSON and Codex TOML configurations, spot risky settings, compare clients, and preview JSON fixes before applying them.
-
-`Python 3.10+` · `CLI` · `MIT`
-
-[Source](https://github.com/bidarx/mcpvigil) · [Docs](https://bidarx.github.io/mcpvigil/) · [Releases](https://github.com/bidarx/mcpvigil/releases)
-
-[![mcpvigil tests](https://github.com/bidarx/mcpvigil/actions/workflows/ci.yml/badge.svg)](https://github.com/bidarx/mcpvigil/actions/workflows/ci.yml)
-
-</td>
-<td width="50%" valign="top">
-
-#### <img src="assets/logos/ctxslice.svg" width="26" alt="" /> [ctxslice](https://github.com/bidarx/ctxslice)
-
-**Give AI coding tools the context they actually need.**
-
-Package repository files with git-aware filtering, estimated token budgets, and secret redaction.
-
-`Python 3.10+` · `CLI + GUI` · `MIT`
-
-[Source](https://github.com/bidarx/ctxslice) · [Docs](https://bidarx.github.io/ctxslice/) · [Releases](https://github.com/bidarx/ctxslice/releases)
-
-[![ctxslice tests](https://github.com/bidarx/ctxslice/actions/workflows/ci.yml/badge.svg)](https://github.com/bidarx/ctxslice/actions/workflows/ci.yml)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-```bash
-mcpvigil check --discover
-mcpvigil fix mcp.json # preview only
-```
-
-</td>
-<td width="50%" valign="top">
-
-```bash
-ctxslice --help
-```
-
-</td>
-</tr>
-</table>
-
-### 02 / More projects
-
-| Project | What it does | Try it |
+| Project | Why it exists | Links |
 |:--|:--|:--|
-| <img src="assets/logos/polygauge.svg" width="20" alt="" /> **[polygauge](https://github.com/bidarx/polygauge)** | Inspect GLB, glTF and OBJ assets against 3D performance budgets. | [Browser demo](https://bidarx.github.io/polygauge/) · [Release](https://github.com/bidarx/polygauge/releases) |
-| <img src="assets/logos/cuevet.svg" width="20" alt="" /> **[cuevet](https://github.com/bidarx/cuevet)** | Check, shift and convert SRT/VTT subtitles. | [Browser demo](https://bidarx.github.io/cuevet/) · [Release](https://github.com/bidarx/cuevet/releases) |
-| <img src="assets/logos/envsieve.svg" width="20" alt="" /> **[envsieve](https://github.com/bidarx/envsieve)** | Lint `.env` files and check for potential credential leaks. | [Docs](https://bidarx.github.io/envsieve/) · [Release](https://github.com/bidarx/envsieve/releases) |
-| <img src="assets/logos/video-trimmer.svg" width="20" alt="" /> **[Windows Video Trimmer](https://github.com/bidarx/windows-rightclick-video-trimmer)** | Trim video directly from the Windows context menu. | [Source & setup](https://github.com/bidarx/windows-rightclick-video-trimmer#readme) |
+| <img src="assets/logos/mcpvigil.svg" width="22" alt="" /> **[mcpvigil](https://github.com/bidarx/mcpvigil)** | Find risky MCP settings, compare configs, and preview safe fixes. | [Docs](https://bidarx.github.io/mcpvigil/) · [Code](https://github.com/bidarx/mcpvigil) |
+| <img src="assets/logos/ctxslice.svg" width="22" alt="" /> **[ctxslice](https://github.com/bidarx/ctxslice)** | Package useful code context for AI tools without dragging in everything. | [Docs](https://bidarx.github.io/ctxslice/) · [Code](https://github.com/bidarx/ctxslice) |
+| <img src="assets/logos/polygauge.svg" width="22" alt="" /> **[polygauge](https://github.com/bidarx/polygauge)** | Check GLB, glTF and OBJ asset budgets before shipping a game. | [Live demo](https://bidarx.github.io/polygauge/) · [Code](https://github.com/bidarx/polygauge) |
+| <img src="assets/logos/cuevet.svg" width="22" alt="" /> **[cuevet](https://github.com/bidarx/cuevet)** | Inspect, shift and convert SRT/VTT subtitle files. | [Live demo](https://bidarx.github.io/cuevet/) · [Code](https://github.com/bidarx/cuevet) |
+| <img src="assets/logos/envsieve.svg" width="22" alt="" /> **[envsieve](https://github.com/bidarx/envsieve)** | Catch environment configuration mistakes and potential leaked secrets. | [Docs](https://bidarx.github.io/envsieve/) · [Code](https://github.com/bidarx/envsieve) |
+| <img src="assets/logos/video-trimmer.svg" width="22" alt="" /> **[Windows Video Trimmer](https://github.com/bidarx/windows-rightclick-video-trimmer)** | Trim local video directly from Windows Explorer. | [Code](https://github.com/bidarx/windows-rightclick-video-trimmer) |
 
----
+### `$ ./featured --run`
 
-### 03 / What I work with
+```bash
+# Audit MCP configs without launching any MCP servers
+mcpvigil check --discover
 
-**Development** &nbsp; Python · C# · developer tooling · local-first workflows
+# Review potential config changes before writing anything
+mcpvigil fix mcp.json
 
-**3D & games** &nbsp; Blender · Unity · Unreal Engine · Godot · asset pipelines
+# Inspect 3D asset limits
+polygauge --help
+```
 
-**Motion & media** &nbsp; After Effects · video editing · visual effects · media automation
+[![mcpvigil CI](https://github.com/bidarx/mcpvigil/actions/workflows/ci.yml/badge.svg)](https://github.com/bidarx/mcpvigil/actions/workflows/ci.yml)
+[![ctxslice CI](https://github.com/bidarx/ctxslice/actions/workflows/ci.yml/badge.svg)](https://github.com/bidarx/ctxslice/actions/workflows/ci.yml)
+[![polygauge CI](https://github.com/bidarx/polygauge/actions/workflows/ci.yml/badge.svg)](https://github.com/bidarx/polygauge/actions/workflows/ci.yml)
 
----
+### `$ cat toolkit.txt`
 
-<sub>Working on something similar? Explore a repository, open an issue, or reach out at [bidarvfx@gmail.com](mailto:bidarvfx@gmail.com). Built for real-world use, improved through feedback.</sub>
+`Python` · `C#` · `Blender` · `After Effects` · `Unity` · `Unreal Engine` · `Godot`
+
+<sub>Working on something similar? Start a discussion in a repository or <a href="mailto:bidarvfx@gmail.com">get in touch</a>. All projects are developed openly; feedback and reproducible bug reports are welcome.</sub>
