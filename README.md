@@ -1,16 +1,32 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-hero-dark-v2.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-hero-light-v2.svg">
-  <img src="assets/terminal-hero-dark-v2.svg" width="100%" alt="Animated terminal: I build things that work. Code, motion, and 3D tools.">
-</picture>
+<table>
+<tr>
+<td width="43%" align="center" valign="middle">
 
-<p align="center">
-  <a href="https://bidarx.github.io/bidarx/"><strong>PORTFOLIO</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.bidarvfx.com/">WEBSITE</a> &nbsp;·&nbsp;
-  <a href="https://youtube.com/@bidarvfx">YOUTUBE</a> &nbsp;·&nbsp;
-  <a href="https://instagram.com/bidarvfx">INSTAGRAM</a> &nbsp;·&nbsp;
-  <a href="mailto:bidarvfx@gmail.com">CONTACT</a>
-</p>
+<img src="assets/bidarx_360_rotation.gif" width="290" alt="360-degree rotating green dot-matrix portrait of Bidar" />
+
+</td>
+<td width="57%" valign="middle">
+
+### `~/bidarx / about`
+
+# BIDARX
+
+**Independent Developer · VFX Artist**
+
+```text
+> location   Netherlands
+> focus      Open-source tools
+> creative   3D / Games / Motion
+> approach   Local-first software
+```
+
+**[PORTFOLIO](https://bidarx.github.io/bidarx/)** · **[WEBSITE](https://www.bidarvfx.com/)**
+
+[YouTube](https://youtube.com/@bidarvfx) · [Instagram](https://instagram.com/bidarvfx) · [Contact](mailto:bidarvfx@gmail.com)
+
+</td>
+</tr>
+</table>
 
 ---
 
